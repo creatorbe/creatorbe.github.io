@@ -9,6 +9,7 @@ about: Fullstack Dev & IT Generalist
 disqus_shortname: creatorbe
 google_analytics: UA-96556810-1
 avatar_url: /static/img/avatar.jpg
+share_image: /static/img/share.png
 
 enableTags: true
 tagarray: []
@@ -62,24 +63,6 @@ plugins:
   - jekyll-paginate
   - jekyll-gist
   - jekyll-sitemap
-
-defaults:
-  - scope:
-      path: "googlec4f0cefa4245fd66.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "showcase"
-    values:
-      sitemap: false
-  - scope:
-      path: "cv.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "works"
-    values:
-      sitemap: false
 
 compress_html:
   clippings: all

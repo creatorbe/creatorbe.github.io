@@ -43,7 +43,7 @@ description: "Comprehensive guide for MikroTik, UniFi, ZeroTier, TP-Link & AdGua
 
 ---
 
-# Ultimate Network Infrastructure Guide
+## Ultimate Network Infrastructure Guide
 
 This guide is designed to be followed from top to bottom. It transforms a fresh Mikrotik into a powerful, segmented network firewall with ad-blocking and remote access capabilities.
 

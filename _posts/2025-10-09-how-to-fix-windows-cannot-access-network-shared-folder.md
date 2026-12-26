@@ -34,7 +34,7 @@ description: "Fixing folder sharing issues, unauthenticated permission access de
 
 اللهم آمين
 
-# Step by step fixing error windows shared folder
+## Step by step fixing error windows shared folder
 
 Are you trying to access a shared folder on your local network (like `\\192.168.50.100\Server File`) but getting errors like:
 

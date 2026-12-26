@@ -3,6 +3,7 @@ layout: compress
 ---
 <!DOCTYPE html>
 {% capture seo_url %}{{ site.url }}{{ page.url | replace: 'index.html', '' }}{% endcapture %}
+{% capture seo_image %}{{ site.url }}{{ site.share_image }}{% endcapture %}
 {% if page.description %}{% assign seo_description = page.description %}{% elsif page.layout == 'posts_by_category' %}{% capture seo_description %}{{ page.title }}: articles, tutorials, and notes on {{ site.title }} by {{ site.full_name }}.{% endcapture %}{% else %}{% assign seo_description = site.long_description %}{% endif %}
 {% if page.title %}{% capture seo_title %}{{ page.title }} - {{ site.title }}{% endcapture %}{% else %}{% capture seo_title %}{{ site.title }} | {{ site.description }}{% if paginator.page > 1 %} - Page {{ paginator.page }}{% endif %}{% endcapture %}{% endif %}
 <html lang="{{ page.lang | default: 'en' }}">
@@ -43,11 +44,10 @@ layout: compress
       <meta content="{{ site.url }}/about/" property="article:author">
     {% endif %}
 
-    {% if page.image %}
-      <meta content="{{ site.url }}/static/img/posts/{{ page.image }}" property="og:image">
-    {% else %}
-      <meta content="{{ site.url }}{{ site.avatar_url }}" property="og:image">
-    {% endif %}
+    <meta content="{{ seo_image }}" property="og:image">
+    <meta content="1200" property="og:image:width">
+    <meta content="630" property="og:image:height">
+    <meta content="{{ seo_image }}" name="twitter:image">
 
     {% if page.categories %}
       {% for category in page.categories limit:1 %}
@@ -82,7 +82,7 @@ layout: compress
     {% endif %}
 
     {% if page.date %}
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ seo_description | jsonify }},"inLanguage":"{{ page.lang | default: 'en' }}","datePublished":"{{ page.date | date_to_xmlschema }}","mainEntityOfPage":"{{ seo_url }}","image":"{{ site.url }}{{ site.avatar_url }}","author":{"@type":"Person","name":{{ site.full_name | jsonify }},"alternateName":{{ site.author | jsonify }},"url":"https://creatorbe.com/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ seo_description | jsonify }},"inLanguage":"{{ page.lang | default: 'en' }}","datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","mainEntityOfPage":"{{ seo_url }}","url":"{{ seo_url }}","image":"{{ seo_image }}","author":{"@type":"Person","name":{{ site.full_name | jsonify }},"alternateName":{{ site.author | jsonify }},"url":"https://creatorbe.com/"}}</script>
     {% elsif page.url == '/' or page.url == '/index.html' %}
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":{{ site.title | jsonify }},"alternateName":"creatorbe","url":"{{ site.url }}/","description":{{ seo_description | jsonify }},"publisher":{"@type":"Person","name":{{ site.full_name | jsonify }},"alternateName":["creatorbe","CreatorB"],"url":"https://creatorbe.com/","sameAs":["https://github.com/CreatorB","https://www.linkedin.com/in/creatorbe"]}}</script>
     {% endif %}

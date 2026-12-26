@@ -36,7 +36,7 @@ _"hanya kepada Allah kita meminta, semoga lelah kita lillah"_
  رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ
 
 ---
-# A step-by-step guide to creating a clean portfolio website
+## A step-by-step guide to creating a clean portfolio website
 
 ## Introduction
 

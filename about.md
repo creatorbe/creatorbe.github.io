@@ -15,14 +15,12 @@ codename : `creatorb` [creatorbe]
 al-Faqir yang Allah karuniakan rasa suka dalam mempelajari islam dan perangkat lunak komputer.
 
 
-Blog's
-======
+## Blog's
 
 This is creatorb's personal blog's and developed with love! Mostly all contents here based on my life story, that's mean we will talk about software development, muslim lifestyle, and another my lifehack experiences.
 
 
-License
-=======
+## License
 
 * **Content**
 
@@ -41,8 +39,7 @@ If you plan to include our source code in site templates or to package it with o
 I already posted how this blog [work behind the scenes](https://creatorbe.github.io/en/git/minds/2015/10/26/gh-pages-creatorbe.html). For details documentations included source and license, you can directly check the project on my github repository [creatorbe.github.io](https://github.com/creatorbe/creatorbe.github.io)
 
 
-Warning
-=======
+## Warning
 
 Every string here had been typed by my finger, if one day you have been found text error, miss understanding or totally wrong, please hurry up let me know about that, because imma human like you too.
 

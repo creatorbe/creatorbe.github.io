@@ -193,20 +193,17 @@ Alt-H2
 ------
 ```
  
-# H1
-## H2
-### H3
-#### H4
-##### H5
-###### H6
- 
-Alternatively, for H1 and H2, an underline-ish style:
- 
-Alt-H1
-======
- 
-Alt-H2
-------
+<div class="header-demo">
+<p style="font-size:25px;color:#696969;font-weight:normal;margin-bottom:10px">H1</p>
+<p style="font-size:30px;color:#696969;font-weight:normal;margin-bottom:5px">H2</p>
+<p style="font-size:24px;color:#696969;font-weight:normal;margin-bottom:5px">H3</p>
+<p style="font-size:18px;color:#696969;font-weight:normal;margin-bottom:5px">H4</p>
+<p style="font-size:14px;color:#696969;font-weight:normal;margin-bottom:5px">H5</p>
+<p style="font-size:12px;color:#696969;font-weight:normal;margin-bottom:5px">H6</p>
+<p>Alternatively, for H1 and H2, an underline-ish style:</p>
+<p style="font-size:25px;color:#696969;font-weight:normal;margin-bottom:10px;border-bottom:1px solid #696969">Alt-H1</p>
+<p style="font-size:30px;color:#696969;font-weight:normal;margin-bottom:5px;border-bottom:1px solid #696969">Alt-H2</p>
+</div>
 
 
 ### HTML inline

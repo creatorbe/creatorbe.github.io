@@ -32,7 +32,7 @@ Berikut rangkuman dari materi Redhat Academy, sekedar catatan sederhana, semoga 
 
 
 
-# *Bab 1. Memulai Red Hat Enterprise Linux*
+## *Bab 1. Memulai Red Hat Enterprise Linux*
 
 - [x]  Visi : Mengenal Open Source, Linux, Linux Distributions, Red Hat Enterprise Linux
 - [x]  Misi : Menjelaskan tujuan open source, Linux, Linux distributions, Red Hat enterprise Linux
