@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title:  "Begadang Menjalin Relasi dan Meraup Keuntungan Pasti"
 date:   2017-03-31 13:45:21 +0700
 categories: [islam]

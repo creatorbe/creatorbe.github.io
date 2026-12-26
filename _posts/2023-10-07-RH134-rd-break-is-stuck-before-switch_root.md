@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title: "Solved rd.break is stuck at Warning: Break before switch_root - RHA134"
 date: 2023-10-07 22:35:05 +0700
 categories: [kuliah,sibermu,linux,rha]

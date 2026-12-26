@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About
+description: "About Hasan B (creatorbe), fullstack developer and IT generalist from Indonesia."
 permalink: /about/
 ---
 

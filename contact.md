@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Contact
+description: "Contact Hasan B (creatorbe) about a job, a project, or a question."
 permalink: /contact/
 ---
 

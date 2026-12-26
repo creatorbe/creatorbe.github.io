@@ -1,7 +1,9 @@
 title: creatorbe links
 subtitle: A way to convert something into a readable string
 description: Hasan B | Fullstack Dev & IT Generalist
+long_description: Tutorials and notes on Android, Linux, Windows, networking, and web development by Hasan B, plus a free ICT module (Modul TIK) for Grades 7-12.
 author: creatorbe
+full_name: Hasan B
 github: https://github.com/CreatorB
 about: Fullstack Dev & IT Generalist
 disqus_shortname: creatorbe
@@ -56,10 +58,28 @@ paginate: 13
 per_page: 13
 paginate_path: "/page/:num/"
 markdown: kramdown
-gems:
+plugins:
   - jekyll-paginate
   - jekyll-gist
   - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: "googlec4f0cefa4245fd66.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "showcase"
+    values:
+      sitemap: false
+  - scope:
+      path: "cv.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "works"
+    values:
+      sitemap: false
 
 compress_html:
   clippings: all

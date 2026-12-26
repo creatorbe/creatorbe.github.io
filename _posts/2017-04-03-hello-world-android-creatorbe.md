@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title: "Hello android World!"
 date: 2017-04-03 04:03:14 +0700
 categories: [programming,android]

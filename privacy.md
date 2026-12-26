@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Privacy Policy
+description: "Privacy policy and cookie information for creatorbe.github.io."
 permalink: /privacy/
 ---
 

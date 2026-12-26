@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title: "Cara Install Postman di Ubuntu"
 date: 2018-03-08 17:42:13 +0700
 categories: [programming]

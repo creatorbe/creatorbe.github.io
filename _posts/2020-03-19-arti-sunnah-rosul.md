@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title: "Apa itu sunnah Rosul?"
 date: 2020-03-19 13:06:42 +0700
 categories: [islam]

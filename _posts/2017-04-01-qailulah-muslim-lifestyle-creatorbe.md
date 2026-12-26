@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title:  "Qoilulah Muslim Lifestyle"
 date:   2017-04-01 13:45:21 +0700
 categories: [islam,lifestyle]

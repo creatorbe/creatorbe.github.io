@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title: "Red Hat Academy (RHA) Sibermu - Bab 1"
 date: 2023-09-05 00:45:05 +0700
 categories: [kuliah,sibermu,linux,rha]

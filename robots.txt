@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creatorbe.github.io/sitemap.xml
+Sitemap: https://creatorbe.github.io/modules/ict/sitemap.xml

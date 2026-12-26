@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title: "Java dan XML dibalik layar"
 date: 2017-04-03 04:03:05 +0700
 categories: [programming,android,minds]

@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title: "Gradle itu apa sih?"
 date: 2017-03-30 13:16:23 +0700
 categories: [programming,android]

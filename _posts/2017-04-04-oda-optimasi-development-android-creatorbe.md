@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title: "ODA - Optimasi Development Android"
 date: 2017-04-04 03:33:05 +0700
 categories: [programming,android,minds]

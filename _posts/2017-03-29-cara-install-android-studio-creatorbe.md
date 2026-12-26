@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: id
 title:  "Instalasi android studio"
 date:   2017-03-29 11:50:41 +0700
 categories: [programming,android]
