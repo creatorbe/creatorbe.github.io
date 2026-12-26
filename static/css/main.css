@@ -18,11 +18,11 @@ span.time, span.categories {
   margin-bottom: 5px;
   font-size: 11px;
 }
-h1, h2, h3 {
+h1, h2, h3, .author-name {
   color: #696969;
   font-weight: normal;
 }
-h1 {
+h1, .author-name {
   margin-bottom: 10px;
   font-size: 25px;
 }
