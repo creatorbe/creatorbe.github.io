@@ -44,6 +44,8 @@ urls:
       url: /category/android
     - text: Projects
       url: /projects/
+    - text: Modul TIK
+      url: /modules/ict/
     - text: CV
       # url: /cv.html
       url: https://drive.google.com/drive/folders/1oveQMGdYK6KNpTYmZ5OlkjvRroiQ9Qx4
