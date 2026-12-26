@@ -138,3 +138,95 @@ h1, h2, h3, h4 {
     display: none;
   }
 }
+
+/* Curriculum vitae layout */
+.cv-head {
+  border-bottom: 2px solid #222;
+  padding-bottom: 12px;
+  margin-bottom: 6px;
+}
+.cv-role {
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  margin: 2px 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.cv-summary {
+  text-align: center;
+  margin: 0 auto 12px;
+  max-width: 150mm;
+  line-height: 1.5;
+}
+.cv-contact {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.cv-contact li {
+  display: inline-block;
+  margin: 0 8px;
+}
+.competencies {
+  margin: 0;
+}
+.competencies dt {
+  float: left;
+  clear: left;
+  width: 32%;
+  font-weight: bold;
+  padding-right: 12px;
+}
+.competencies dd {
+  margin: 0 0 6px 32%;
+  line-height: 1.45;
+}
+.role-company {
+  margin: 6px 0 4px;
+  line-height: 1.45;
+}
+.cv-head + .section {
+  padding-top: 22px;
+}
+ul li {
+  line-height: 1.45;
+}
+.projects li {
+  margin-bottom: 8px;
+}
+.tags {
+  color: #555;
+  font-size: 11px;
+}
+.plain-list li {
+  margin-bottom: 5px;
+}
+.cv-footer {
+  margin-top: 26px;
+  padding-top: 10px;
+  border-top: 1px solid #999;
+  text-align: center;
+  font-size: 11px;
+  color: #444;
+}
+a {
+  color: #16558f;
+}
+
+@media screen and (max-width: 800px) {
+  .competencies dt {
+    float: none;
+    width: auto;
+    margin-top: 8px;
+  }
+  .competencies dd {
+    margin: 2px 0 0;
+  }
+  .cv-contact li {
+    display: block;
+  }
+}

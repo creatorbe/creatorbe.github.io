@@ -14,6 +14,12 @@ codename : `creatorb` [creatorbe]
 
 al-Faqir yang Allah karuniakan rasa suka dalam mempelajari islam dan perangkat lunak komputer.
 
+Software engineer and IT generalist: fullstack, mobile and infrastructure work, plus IT
+operations and Computer Science teaching at Ma'had Tahfizh Al-Qur'an Al-Imam Asy-Syathiby.
+The full curriculum vitae is at [creatorbe.github.io/cv.html](https://creatorbe.github.io/cv.html),
+and the free ICT textbook I wrote for Grades 7-12 is at
+[creatorbe.github.io/modules/ict/](https://creatorbe.github.io/modules/ict/).
+
 
 ## Blog's
 
