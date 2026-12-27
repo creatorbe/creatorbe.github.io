@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://creatorbe.github.io/sitemap.xml
 Sitemap: https://creatorbe.github.io/modules/ict/sitemap.xml
+Sitemap: https://creatorbe.github.io/apps/sitemap.xml
